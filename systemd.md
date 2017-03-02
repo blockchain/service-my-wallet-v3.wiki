@@ -2,12 +2,14 @@
 vim /etc/systemd/system/blockchain-wallet-service.service
 
 #Configuration
+
 [Unit]
 
 Description=BlockChainWallet
 
 
 [Service]
+
 ExecStart=/usr/bin/node /usr/bin/blockchain-wallet-service start
 
 ExecStop=/usr/bin/node /usr/bin/blockchain-wallet-service stop
