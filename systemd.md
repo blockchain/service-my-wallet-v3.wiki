@@ -1,7 +1,7 @@
 #Create Service
 vim /etc/systemd/system/blockchain-wallet-service.service
 
-#Put Text
+#Configuration
 [Unit]
 Description=BlockChainWallet
 
