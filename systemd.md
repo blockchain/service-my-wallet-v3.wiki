@@ -4,7 +4,7 @@ vim /etc/systemd/system/blockchain-wallet-service.service
 #Configuration
 [Unit]
 Description=BlockChainWallet
-
+'
 [Service]
 ExecStart=/usr/bin/node /usr/bin/blockchain-wallet-service start
 ExecStop=/usr/bin/node /usr/bin/blockchain-wallet-service stop
@@ -12,7 +12,7 @@ Restart=always
 RestartSec=10
 StandardOutput=syslog
 StandardError=syslog
-SyslogIdentifier=blockchain-wallet
+SyslogIdentifier=blockchain-wallet'
 
 Environment=NODE_ENV=production PORT=3000
 
