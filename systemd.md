@@ -31,7 +31,11 @@ Environment=NODE_ENV=production PORT=3000
 WantedBy=multi-user.target
 
 #Command
+
 systemctl enable blockchain-wallet-service
+
 systemctl start blockchain-wallet-service
+
 systemctl status blockchain-wallet-service
+
 systemctl stop blockchain-wallet-service
