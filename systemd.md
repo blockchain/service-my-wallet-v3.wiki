@@ -25,6 +25,7 @@ SyslogIdentifier=blockchain-wallet
 Environment=NODE_ENV=production PORT=3000
 
 [Install]
+
 WantedBy=multi-user.target
 
 #Command
